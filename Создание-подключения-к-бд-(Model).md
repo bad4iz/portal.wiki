@@ -8,8 +8,8 @@ $coreDbModel = DbCoreNotOrm::getInstance();
 
 //$coreDbModel->db->user()->insert(['name'=>'вася']);
 
-foreach ($coreDbModel->db->application() as $application) {
-  echo $application->author["name"] . ": $application[title]  <br>";
+foreach ($coreDbModel->db->user() as $item) {
+  echo "$item[name]  <br>";
 }
 
 ````
